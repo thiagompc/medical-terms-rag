@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { loadDbConfig, loadGeminiConfig } from '../src/config.ts';
+import { loadDbConfig, loadGeminiConfig } from '../../src/config.ts';
 
 describe('loadDbConfig', () => {
   it('accepts a postgres URL', () => {

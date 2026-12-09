@@ -10,14 +10,18 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "test": "vitest run test/unit",
+    "test:integration": "vitest run test/integration",
+    "test:watch": "vitest test/unit",
+    "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts"
   },
   "dependencies": {
+    "pg": "^8.23.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
+    "@types/pg": "^8.23.1",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
