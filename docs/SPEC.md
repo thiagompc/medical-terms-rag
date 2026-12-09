@@ -17,7 +17,7 @@ The dictionary is **fictional** on purpose. With real terms, the model could ans
 | Piece | Choice | Why |
 | --- | --- | --- |
 | Language | TypeScript (Node 24, ESM) | Project requirement |
-| Runtime | `tsx` | Runs TS directly, no build step |
+| Runtime | Node's built-in type stripping | Node 24 runs `.ts` files directly: no build step and no extra dependency. Only erasable syntax is allowed (no `enum`, no parameter properties) |
 | Database | Postgres 16 + `pgvector` (Docker Compose) | Full-text and vector search in the same database and the same query |
 | Database access | `pg` with hand-written SQL | Search is the core of the project; an ORM would hide exactly what we want to show |
 | Validation | `zod` | One schema validates both the dataset and the tool arguments |

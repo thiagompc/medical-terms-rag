@@ -31,7 +31,7 @@ answer with [ACRONYM] citations, or "I don't know"
 
 ## Stack
 
-TypeScript (Node 24), Postgres 16 + pgvector (Docker Compose), `pg` with hand-written SQL, zod, Gemini (`@google/genai`), Vitest.
+TypeScript run directly by Node 24 (no build step), Postgres 16 + pgvector (Docker Compose), `pg` with hand-written SQL, zod, Gemini (`@google/genai`), Vitest.
 
 ## Running it
 

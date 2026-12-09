@@ -1,0 +1,24 @@
+{
+  "name": "medical-terms-rag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RAG agent over a fictional dictionary of medical acronyms, with evals.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
