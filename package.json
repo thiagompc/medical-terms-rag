@@ -14,7 +14,8 @@
     "test:integration": "vitest run test/integration",
     "test:watch": "vitest test/unit",
     "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
-    "ingest": "node --env-file-if-exists=.env src/ingest.ts"
+    "ingest": "node --env-file-if-exists=.env src/ingest.ts",
+    "search": "node --env-file-if-exists=.env src/search.ts"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",

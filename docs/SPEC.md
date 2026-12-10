@@ -53,9 +53,9 @@ Acceptance: running it twice in a row creates no duplicate rows, and the second 
 
 ## Search
 
-Shared signature: `search(query, { mode: 'text' | 'vector' | 'hybrid', limit = 5 })`, returning `{ acronym, fullName, score }[]`.
+Shared signature: `search(query, { mode: 'text' | 'vector' | 'hybrid', limit = 5 })`, returning `{ acronym, full_name, score }[]`.
 
-- **Text:** `websearch_to_tsquery('english', query)` ranked with `ts_rank_cd`, plus an exact case-insensitive acronym match boosted to the top.
+- **Text:** the question's lexemes (english config: stemming, stop words removed) joined with OR and ranked with `ts_rank_cd`. `websearch_to_tsquery` is not used because it ANDs every word, so a natural-language question would rarely match. A term whose acronym appears as a token of the question is boosted to the top.
 - **Vector:** embed the query (`taskType: RETRIEVAL_QUERY`) and order by cosine distance (`<=>`).
 - **Hybrid:** Reciprocal Rank Fusion (k = 60) of both lists, in a single SQL query with CTEs.
 
