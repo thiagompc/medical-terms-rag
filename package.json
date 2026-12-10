@@ -13,9 +13,11 @@
     "test": "vitest run test/unit",
     "test:integration": "vitest run test/integration",
     "test:watch": "vitest test/unit",
-    "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts"
+    "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
+    "ingest": "node --env-file-if-exists=.env src/ingest.ts"
   },
   "dependencies": {
+    "@google/genai": "^3.9.0",
     "pg": "^8.23.1",
     "zod": "^4.6.7"
   },
