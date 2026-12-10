@@ -1,0 +1,1052 @@
+[
+  {
+    "acronym": "VRS",
+    "full_name": "Velmont Rhythm Syndrome",
+    "category": "cardiology",
+    "definition": "An inherited conduction disorder in which the heart briefly pauses after sustained exercise, causing lightheadedness during the cool-down period rather than during the effort itself.",
+    "usage_example": "The runner only felt dizzy a few minutes after crossing the finish line, so VRS was suspected."
+  },
+  {
+    "acronym": "CAPI",
+    "full_name": "Cardiac Arrhythmia Pause Index",
+    "category": "cardiology",
+    "definition": "A score from 0 to 10 that summarizes how often and for how long the heartbeat pauses on a 48-hour monitor. Values above 6 suggest an evaluation for a pacemaker.",
+    "usage_example": "Her CAPI of 7 led to a referral to the rhythm clinic."
+  },
+  {
+    "acronym": "KHD",
+    "full_name": "Kellmore Hypertrophic Drift",
+    "category": "cardiology",
+    "definition": "Gradual thickening of the left ventricular wall that develops in people who sleep fewer than five hours a night for several years. It often reverses after sleep improves.",
+    "usage_example": "After two years of night shifts, the echo showed early KHD."
+  },
+  {
+    "acronym": "TVF",
+    "full_name": "Transient Valve Flutter",
+    "category": "cardiology",
+    "definition": "A harmless fluttering of the mitral valve, heard as a soft click during a fever, that disappears once body temperature returns to normal.",
+    "usage_example": "The click was gone when the fever broke, confirming TVF."
+  },
+  {
+    "acronym": "ORBS",
+    "full_name": "Ostrand Reverse Blood-pressure Sign",
+    "category": "cardiology",
+    "definition": "A drop in systolic blood pressure of more than 15 mmHg when the patient raises both arms above the head. It is considered an early marker of a stiffened aorta.",
+    "usage_example": "A positive ORBS prompted an ultrasound of the aorta."
+  },
+  {
+    "acronym": "PCL",
+    "full_name": "Pellingham Chest Lock",
+    "category": "cardiology",
+    "definition": "Sudden chest tightness triggered by cold drinks, caused by a spasm of the esophagus that mimics angina. Heart tests are normal.",
+    "usage_example": "His chest pain after iced coffee turned out to be PCL, not angina."
+  },
+  {
+    "acronym": "HMR-2",
+    "full_name": "Heart Muscle Recovery stage 2",
+    "category": "cardiology",
+    "definition": "The second of four stages on the Torvane Recovery Scale after a heart attack, when the patient can walk 200 meters without chest pain but still needs supervised rehabilitation.",
+    "usage_example": "She reached HMR-2 three weeks after the infarction."
+  },
+  {
+    "acronym": "TRS",
+    "full_name": "Torvane Recovery Scale",
+    "category": "cardiology",
+    "definition": "A four-stage scale, from HMR-1 to HMR-4, that describes functional recovery after a heart attack, from bed rest to unrestricted activity.",
+    "usage_example": "The cardiology team documents the TRS stage at every visit."
+  },
+  {
+    "acronym": "DAX",
+    "full_name": "Delayed Aortic Expansion",
+    "category": "cardiology",
+    "definition": "A condition in which the aorta stretches more slowly than normal with each heartbeat. It is measured by ultrasound and is linked to high pulse pressure in older adults.",
+    "usage_example": "DAX was measured with an echo contrast exchange study."
+  },
+  {
+    "acronym": "QCS",
+    "full_name": "Quillon Cardiac Shadow",
+    "category": "cardiology",
+    "definition": "A faint double outline of the heart border on a chest X-ray, caused by fluid trapped between the two layers of the pericardium. It usually needs no treatment.",
+    "usage_example": "The radiologist reported a QCS but no other abnormality."
+  },
+  {
+    "acronym": "BSA-H",
+    "full_name": "Bressard Syncope Assessment for the Heart",
+    "category": "cardiology",
+    "definition": "A bedside checklist of nine questions used to decide whether a fainting episode probably has a heart cause and needs hospital admission.",
+    "usage_example": "With five positive answers on the BSA-H, he was admitted for monitoring."
+  },
+  {
+    "acronym": "LVN",
+    "full_name": "Left Ventricular Notching",
+    "category": "cardiology",
+    "definition": "A small dip in the left ventricular pressure curve seen during cardiac catheterization. It is typical of Kellmore Hypertrophic Drift.",
+    "usage_example": "LVN on the pressure tracing supported the diagnosis of KHD."
+  },
+  {
+    "acronym": "SEP",
+    "full_name": "Sorrel Exercise Paradox",
+    "category": "cardiology",
+    "definition": "A rise in resting heart rate, instead of the expected fall, after six weeks of intense endurance training. It indicates overtraining.",
+    "usage_example": "Her resting pulse went up during marathon training, a classic SEP."
+  },
+  {
+    "acronym": "AMT",
+    "full_name": "Ambrecht Microvascular Tightness",
+    "category": "cardiology",
+    "definition": "Narrowing of the heart's smallest blood vessels that causes chest pain in patients whose main coronary arteries look normal on angiography.",
+    "usage_example": "Angiography was clean, so the chest pain was attributed to AMT."
+  },
+  {
+    "acronym": "NCR",
+    "full_name": "Nocturnal Cardiac Racing",
+    "category": "cardiology",
+    "definition": "Episodes of a fast heartbeat, above 130 beats per minute, that start only during deep sleep and wake the patient up.",
+    "usage_example": "He woke up twice a week with his heart pounding, consistent with NCR."
+  },
+  {
+    "acronym": "FRS",
+    "full_name": "Fenwick Reflex Sign",
+    "category": "neurology",
+    "definition": "Brief twitching of the opposite foot when the knee reflex is tested, suggesting irritation of the lower spinal cord.",
+    "usage_example": "A positive FRS on the right side led to a spine MRI."
+  },
+  {
+    "acronym": "CMH",
+    "full_name": "Castellan Migraine Halo",
+    "category": "neurology",
+    "definition": "A migraine aura in which the patient sees a ring of light only around faces, lasting 10 to 20 minutes before the headache starts.",
+    "usage_example": "She knew the headache was coming when the CMH appeared around her colleagues' faces."
+  },
+  {
+    "acronym": "ODN",
+    "full_name": "Oderin Delayed Neuropathy",
+    "category": "neurology",
+    "definition": "Numbness in the hands and feet that appears weeks after recovering from a viral fever and resolves within six months.",
+    "usage_example": "Six weeks after the flu-like illness, he developed ODN in both feet."
+  },
+  {
+    "acronym": "NWS",
+    "full_name": "Nyland Word Slip",
+    "category": "neurology",
+    "definition": "A temporary inability to recall nouns, while verbs are preserved, lasting less than an hour and linked to dehydration.",
+    "usage_example": "After the long hike she could not name objects for 30 minutes, a typical NWS."
+  },
+  {
+    "acronym": "TGP",
+    "full_name": "Torvane Gait Pattern",
+    "category": "neurology",
+    "definition": "A shuffling walk with unusually wide arm swings, seen in Varnell Neurodegenerative Disease.",
+    "usage_example": "The neurologist noticed the TGP as soon as the patient walked into the room."
+  },
+  {
+    "acronym": "VND",
+    "full_name": "Varnell Neurodegenerative Disease",
+    "category": "neurology",
+    "definition": "A slowly progressive brain disorder that begins after age 60 with balance problems and the Torvane Gait Pattern, followed years later by memory decline.",
+    "usage_example": "His balance problems at 64 were the first sign of VND."
+  },
+  {
+    "acronym": "SPA",
+    "full_name": "Sudden Posture Amnesia",
+    "category": "neurology",
+    "definition": "Short episodes, lasting a few minutes, in which a person forgets how to sit down or stand up despite having normal strength.",
+    "usage_example": "During an SPA episode she stood next to the chair unable to sit."
+  },
+  {
+    "acronym": "HTX-6",
+    "full_name": "Halvorsen Tremor Index",
+    "category": "neurology",
+    "definition": "A scale from 0 to 6 that grades hand tremor by asking the patient to draw a spiral. A score of 6 means the spiral is unrecognizable.",
+    "usage_example": "His HTX-6 improved from 5 to 2 after treatment."
+  },
+  {
+    "acronym": "LCF",
+    "full_name": "Lumbar Cerebrospinal Flicker",
+    "category": "neurology",
+    "definition": "Rhythmic swings in spinal fluid pressure detected during a lumbar puncture, associated with Oderin Delayed Neuropathy.",
+    "usage_example": "The lumbar puncture showed LCF with swings of 6 cmH2O."
+  },
+  {
+    "acronym": "BES",
+    "full_name": "Brightlight Evoked Seizure",
+    "category": "neurology",
+    "definition": "A seizure triggered only by sunlight reflecting off water, not by flashing screens or strobe lights.",
+    "usage_example": "He had a BES while sailing but never while playing video games."
+  },
+  {
+    "acronym": "MPC",
+    "full_name": "Marrick Pain Crossover",
+    "category": "neurology",
+    "definition": "Pain felt on the opposite side of the body from an injury, caused by miswired nerve signals in the spinal cord.",
+    "usage_example": "Her left ankle was sprained, but the pain was in the right ankle: MPC."
+  },
+  {
+    "acronym": "CSD-A",
+    "full_name": "Cortical Sleep Drift, type A",
+    "category": "neurology",
+    "definition": "Brief moments of sleep in one half of the brain while the person stays awake, causing them to ignore one side of their field of vision.",
+    "usage_example": "He bumped into doorframes on his left side during CSD-A episodes."
+  },
+  {
+    "acronym": "KNR",
+    "full_name": "Kessin Nerve Response test",
+    "category": "neurology",
+    "definition": "A bedside test in which a cold metal plate is pressed on the wrist. A response delayed beyond three seconds suggests damage to small nerve fibers.",
+    "usage_example": "The KNR took five seconds, pointing to small fiber damage."
+  },
+  {
+    "acronym": "PEW",
+    "full_name": "Post-Exertion Word blindness",
+    "category": "neurology",
+    "definition": "A temporary inability to read written words, with normal speech, after very intense exercise. It resolves within two hours.",
+    "usage_example": "After the triathlon she could talk normally but could not read her medal's inscription: PEW."
+  },
+  {
+    "acronym": "GHS",
+    "full_name": "Galdin Headache Score",
+    "category": "neurology",
+    "definition": "A score from 0 to 20 that combines the frequency, duration and severity of headaches to decide when preventive treatment is needed. Scores above 12 call for treatment.",
+    "usage_example": "With a GHS of 15, preventive medication was started."
+  },
+  {
+    "acronym": "BWS",
+    "full_name": "Brannock Wheeze Syndrome",
+    "category": "pulmonology",
+    "definition": "Wheezing that occurs only when the patient laughs, caused by brief closure of the vocal cords rather than by asthma.",
+    "usage_example": "Inhalers did not help his laughter-induced wheeze, which was BWS."
+  },
+  {
+    "acronym": "ALF",
+    "full_name": "Alveolar Lace Fibrosis",
+    "category": "pulmonology",
+    "definition": "Fine, net-like scarring of the air sacs seen on CT in people who worked for years with cotton dust. It causes slowly worsening shortness of breath.",
+    "usage_example": "Thirty years in a textile mill had left her with ALF."
+  },
+  {
+    "acronym": "PFX-30",
+    "full_name": "Pulmonary Flow Excursion at 30 seconds",
+    "category": "pulmonology",
+    "definition": "The volume of air a patient can exhale during the first 30 seconds of a sustained breath out. Values under 2 liters suggest narrowed airways.",
+    "usage_example": "His PFX-30 was 1.6 liters, so a bronchodilator trial was started."
+  },
+  {
+    "acronym": "MCS",
+    "full_name": "Morrow Cough Sequence",
+    "category": "pulmonology",
+    "definition": "A pattern of exactly three dry coughs followed by a deep breath, typical of windpipe irritation caused by Lyrexa virus.",
+    "usage_example": "The child's MCS made the pediatrician test for Lyrexa virus."
+  },
+  {
+    "acronym": "HAO",
+    "full_name": "High-Altitude Overbreathing",
+    "category": "pulmonology",
+    "definition": "Fast, shallow breathing that persists for days after returning from mountains above 3,500 meters.",
+    "usage_example": "A week after the trek, she still had HAO at rest."
+  },
+  {
+    "acronym": "TPR",
+    "full_name": "Tessaly Pleural Rub",
+    "category": "pulmonology",
+    "definition": "A creaking sound heard with the stethoscope at the base of the lungs only while the patient lies on their left side.",
+    "usage_example": "The TPR disappeared as soon as he turned onto his back."
+  },
+  {
+    "acronym": "NOV",
+    "full_name": "Nocturnal Oxygen Valley",
+    "category": "pulmonology",
+    "definition": "A drop in blood oxygen below 88 percent that happens once every night at roughly the same time, usually in the early morning hours.",
+    "usage_example": "The overnight oximetry showed a NOV at 4 a.m. every night."
+  },
+  {
+    "acronym": "DBI",
+    "full_name": "Dust Burden Index",
+    "category": "pulmonology",
+    "definition": "An estimate of lifetime inhaled dust, calculated from years in each job multiplied by an exposure factor for that occupation.",
+    "usage_example": "A DBI above 40 is common in former quarry workers."
+  },
+  {
+    "acronym": "LCR",
+    "full_name": "Lung Clearance Ratio",
+    "category": "pulmonology",
+    "definition": "The ratio between the mucus cleared in one hour and the mucus produced, measured with a tracer. A ratio under 0.5 indicates poor clearance.",
+    "usage_example": "Her LCR of 0.3 explained the repeated chest infections."
+  },
+  {
+    "acronym": "VEC",
+    "full_name": "Vashti Exhalation Click",
+    "category": "pulmonology",
+    "definition": "A clicking sound at the end of each breath out, caused by a small flap of tissue in a large airway.",
+    "usage_example": "The VEC was audible without a stethoscope."
+  },
+  {
+    "acronym": "RHT",
+    "full_name": "Reverse Hiccup Trigger",
+    "category": "pulmonology",
+    "definition": "Sudden involuntary breaths out, instead of in, triggered by carbonated drinks. It is harmless.",
+    "usage_example": "Soda gave him RHT episodes that lasted a few minutes."
+  },
+  {
+    "acronym": "CAPS",
+    "full_name": "Chronic Airway Pressure Sensitivity",
+    "category": "pulmonology",
+    "definition": "Breathlessness when air pressure changes quickly, such as in elevators or airplanes, in people whose lung tests are otherwise normal.",
+    "usage_example": "Her CAPS made every flight's descent uncomfortable."
+  },
+  {
+    "acronym": "PSB",
+    "full_name": "Pellmore Stair Breath test",
+    "category": "pulmonology",
+    "definition": "A test in which the patient climbs two flights of stairs while oxygen saturation is measured. A drop of more than 4 percent is abnormal.",
+    "usage_example": "Saturation fell from 97 to 91 percent during the PSB."
+  },
+  {
+    "acronym": "OLS",
+    "full_name": "Ostrand Lung Shadow",
+    "category": "pulmonology",
+    "definition": "A small round shadow on a chest X-ray that moves when the patient changes position, caused by mucus trapped in an airway.",
+    "usage_example": "The OLS shifted between the standing and lying films."
+  },
+  {
+    "acronym": "WFE",
+    "full_name": "Winter Fog Exacerbation",
+    "category": "pulmonology",
+    "definition": "Worsening of cough and breathlessness on foggy winter mornings in people with chronic lung disease.",
+    "usage_example": "She schedules her walks for the afternoon to avoid WFE."
+  },
+  {
+    "acronym": "GRL",
+    "full_name": "Gastric Reflux Lag",
+    "category": "gastroenterology",
+    "definition": "Heartburn that begins four to six hours after a meal instead of right after it, caused by slow emptying of the stomach.",
+    "usage_example": "His heartburn only started in the middle of the night, a pattern typical of GRL."
+  },
+  {
+    "acronym": "CBS",
+    "full_name": "Caldren Bloat Syndrome",
+    "category": "gastroenterology",
+    "definition": "Abdominal swelling that appears only in the evening and is gone by morning, linked to sensitivity to a sugar found in apples and pears.",
+    "usage_example": "Cutting out pears resolved her CBS within a week."
+  },
+  {
+    "acronym": "HLT",
+    "full_name": "Hepatic Lantern Test",
+    "category": "gastroenterology",
+    "definition": "A blood test that measures how quickly the liver breaks down a harmless dye. Slow breakdown suggests reduced liver function.",
+    "usage_example": "The HLT showed the dye was cleared at half the normal speed."
+  },
+  {
+    "acronym": "DMX",
+    "full_name": "Duodenal Motility Index",
+    "category": "gastroenterology",
+    "definition": "A number from 1 to 100 that describes how strongly the first part of the small intestine contracts after a meal.",
+    "usage_example": "A DMX of 18 confirmed weak duodenal contractions."
+  },
+  {
+    "acronym": "PEC",
+    "full_name": "Pellingham Esophageal Cramp",
+    "category": "gastroenterology",
+    "definition": "Severe but brief chest pain while swallowing very hot food, caused by a spasm of the lower esophagus.",
+    "usage_example": "Hot soup reliably triggered his PEC."
+  },
+  {
+    "acronym": "MAV",
+    "full_name": "Mirren Appetite Void",
+    "category": "gastroenterology",
+    "definition": "A complete loss of appetite lasting three to five days after a stomach virus, even after the nausea has gone.",
+    "usage_example": "She ate almost nothing for four days after the stomach bug: MAV."
+  },
+  {
+    "acronym": "TBB",
+    "full_name": "Torvane Bowel Belt",
+    "category": "gastroenterology",
+    "definition": "A ring of thickened muscle in the large intestine, seen on colonoscopy, that can slow the passage of stool.",
+    "usage_example": "The colonoscopy found a TBB in the sigmoid colon."
+  },
+  {
+    "acronym": "LSI",
+    "full_name": "Liver Stiffness Increment",
+    "category": "gastroenterology",
+    "definition": "The increase in liver stiffness, measured by ultrasound elastography, between two exams six months apart.",
+    "usage_example": "An LSI of 3 kPa suggested the liver disease was progressing."
+  },
+  {
+    "acronym": "GCH",
+    "full_name": "Gastric Cold Hypersensitivity",
+    "category": "gastroenterology",
+    "definition": "Stomach pain triggered by ice-cold drinks, without ulcers or inflammation.",
+    "usage_example": "Endoscopy was normal, and his pain after iced drinks was labeled GCH."
+  },
+  {
+    "acronym": "FPR",
+    "full_name": "Fenwick Pancreatic Rhythm",
+    "category": "gastroenterology",
+    "definition": "A daily cycle of pancreatic enzyme release that peaks around midday. Its disruption is linked to poor fat digestion.",
+    "usage_example": "Night-shift workers often have a flattened FPR."
+  },
+  {
+    "acronym": "BIR",
+    "full_name": "Bile Return phenomenon",
+    "category": "gastroenterology",
+    "definition": "Flow of bile back into the stomach during the night, causing a bitter taste on waking.",
+    "usage_example": "The bitter taste every morning was explained by BIR."
+  },
+  {
+    "acronym": "SCX",
+    "full_name": "Sorrel Colon Index",
+    "category": "gastroenterology",
+    "definition": "A colonoscopy score from 0 to 4 that describes how well the bowel was cleaned before the exam. A score of 3 or more is adequate.",
+    "usage_example": "With an SCX of 2, the colonoscopy had to be repeated."
+  },
+  {
+    "acronym": "AGW",
+    "full_name": "Ambrecht Gut Wave",
+    "category": "gastroenterology",
+    "definition": "An unusually strong contraction that sweeps through the small intestine after fasting for more than 18 hours, causing cramps.",
+    "usage_example": "He felt an AGW on the second day of his fast."
+  },
+  {
+    "acronym": "ECP",
+    "full_name": "Early Comfort Plateau",
+    "category": "gastroenterology",
+    "definition": "Feeling full after only a few bites, while hunger returns quickly afterwards.",
+    "usage_example": "Because of ECP, she eats six small meals a day."
+  },
+  {
+    "acronym": "HDS",
+    "full_name": "Hollin Digestive Score",
+    "category": "gastroenterology",
+    "definition": "A questionnaire score from 0 to 40 that tracks indigestion symptoms over four weeks. A drop of 8 points means the treatment is working.",
+    "usage_example": "His HDS fell from 30 to 19 after a month of treatment."
+  },
+  {
+    "acronym": "VCL",
+    "full_name": "Veyra Cell Lysis",
+    "category": "hematology",
+    "definition": "Breakdown of red blood cells that happens only when body temperature rises above 39 °C, causing dark urine during fevers.",
+    "usage_example": "Every high fever turned her urine dark because of VCL."
+  },
+  {
+    "acronym": "PLQ",
+    "full_name": "Platelet Quiet phase",
+    "category": "hematology",
+    "definition": "A period of two to three days after a viral infection when platelets are present in normal numbers but do not clump properly.",
+    "usage_example": "His nosebleeds during the PLQ stopped after three days."
+  },
+  {
+    "acronym": "RCB",
+    "full_name": "Red Cell Banding",
+    "category": "hematology",
+    "definition": "A striped pattern on a blood smear in which red blood cells line up in short columns, typical of high levels of the protein brenalin.",
+    "usage_example": "The lab flagged RCB and recommended a brenalin quantification."
+  },
+  {
+    "acronym": "BRN",
+    "full_name": "Brenalin",
+    "category": "hematology",
+    "definition": "A blood protein made by the liver that helps red blood cells stay apart. High levels cause Red Cell Banding.",
+    "usage_example": "Her BRN level was twice the upper limit."
+  },
+  {
+    "acronym": "IDQ",
+    "full_name": "Iron Drift Quotient",
+    "category": "hematology",
+    "definition": "The ratio between iron stored in the liver and iron circulating in the blood. Values above 3 suggest iron is not being released to make new red cells.",
+    "usage_example": "An IDQ of 4.2 explained his anemia despite normal iron stores."
+  },
+  {
+    "acronym": "CLT-9",
+    "full_name": "Clot Lag Time at 9 minutes",
+    "category": "hematology",
+    "definition": "A test that checks whether a blood sample forms a firm clot within nine minutes. A longer time suggests a deficit of a clotting factor.",
+    "usage_example": "The CLT-9 took 14 minutes, so clotting factors were measured."
+  },
+  {
+    "acronym": "NGA",
+    "full_name": "Nyland Granule Anomaly",
+    "category": "hematology",
+    "definition": "Large blue granules inside white blood cells. It is an inherited feature that does not affect immunity.",
+    "usage_example": "The NGA was found by chance on a routine blood smear."
+  },
+  {
+    "acronym": "SAN",
+    "full_name": "Spleen Ache on Neck flexion",
+    "category": "hematology",
+    "definition": "Pain in the left upper abdomen when bending the neck forward, a sign of an enlarged spleen.",
+    "usage_example": "A positive SAN led to an abdominal ultrasound."
+  },
+  {
+    "acronym": "XBT",
+    "full_name": "Cross-Blood Tolerance test",
+    "category": "hematology",
+    "definition": "A lab test that checks whether a patient's plasma damages donor red cells after two hours at body temperature. It is used before repeated transfusions.",
+    "usage_example": "Each donor unit is checked with an XBT before her monthly transfusion."
+  },
+  {
+    "acronym": "MWV",
+    "full_name": "Marrick White-cell Variance",
+    "category": "hematology",
+    "definition": "The day-to-day variation in white blood cell count. A variance above 25 percent is linked to stress responses.",
+    "usage_example": "His MWV was 31 percent during exam week."
+  },
+  {
+    "acronym": "HRA",
+    "full_name": "Hemoglobin Recovery Arc",
+    "category": "hematology",
+    "definition": "The expected curve of hemoglobin rise after iron treatment, typically 1 g/dL every two weeks.",
+    "usage_example": "Her hemoglobin rose faster than the HRA predicted."
+  },
+  {
+    "acronym": "DLV",
+    "full_name": "Draventi Low-Volume Anemia",
+    "category": "hematology",
+    "definition": "Anemia caused by a lower total blood volume, seen in long-distance swimmers who train in cold water.",
+    "usage_example": "The open-water swimmer's mild anemia was attributed to DLV."
+  },
+  {
+    "acronym": "PCB",
+    "full_name": "Pale Cell Burst",
+    "category": "hematology",
+    "definition": "A sudden increase in very young red blood cells two days after a blood donation.",
+    "usage_example": "The PCB showed his bone marrow was responding normally."
+  },
+  {
+    "acronym": "OBG",
+    "full_name": "Oderin Bleeding Grade",
+    "category": "hematology",
+    "definition": "A five-level grade, from 0 to 4, that describes bleeding severity after dental procedures in people taking blood thinners.",
+    "usage_example": "The extraction caused only OBG 1 bleeding."
+  },
+  {
+    "acronym": "SFA",
+    "full_name": "Sticky Fibrin Aggregation",
+    "category": "hematology",
+    "definition": "Abnormal clumping of fibrin strands that causes small clots in the fingers and toes during cold weather.",
+    "usage_example": "Her fingertips turned purple every winter because of SFA."
+  },
+  {
+    "acronym": "LXV",
+    "full_name": "Lyrexa Virus",
+    "category": "infectious disease",
+    "definition": "A respiratory virus that spreads in autumn, causes the Morrow Cough Sequence and a fever lasting about three days.",
+    "usage_example": "Several children in the class tested positive for LXV in October."
+  },
+  {
+    "acronym": "CDM",
+    "full_name": "Corvidomonas",
+    "category": "infectious disease",
+    "definition": "A bacterium found in shallow fresh water that causes skin ulcers on the legs of people who wade in rivers.",
+    "usage_example": "The leg ulcer culture grew CDM."
+  },
+  {
+    "acronym": "PRF",
+    "full_name": "Pellam River Fever",
+    "category": "infectious disease",
+    "definition": "A fever with joint pain that appears 5 to 10 days after swimming in warm rivers, caused by Corvidomonas.",
+    "usage_example": "A week after the rafting trip, he came down with PRF."
+  },
+  {
+    "acronym": "ZVT",
+    "full_name": "zentravir",
+    "category": "infectious disease",
+    "definition": "An antiviral pill used to shorten Lyrexa Virus infection, taken twice a day for five days.",
+    "usage_example": "Starting ZVT on day one cut her fever short."
+  },
+  {
+    "acronym": "QSI",
+    "full_name": "Quarry Sand Infection",
+    "category": "infectious disease",
+    "definition": "A fungal lung infection in quarry workers, caught by inhaling sand that contains fungal spores.",
+    "usage_example": "The CT showed a halo around the nodule, consistent with QSI."
+  },
+  {
+    "acronym": "MNR",
+    "full_name": "Mirren Night Rash",
+    "category": "infectious disease",
+    "definition": "A red rash on the trunk that appears only at night during the recovery phase of a viral infection.",
+    "usage_example": "The MNR faded every morning and was gone after a week."
+  },
+  {
+    "acronym": "GIW",
+    "full_name": "Gray Incubation Window",
+    "category": "infectious disease",
+    "definition": "The period between exposure and symptoms during which a person can already infect others. For Lyrexa Virus it is about two days.",
+    "usage_example": "Because of the GIW, contacts were asked to stay home for two days."
+  },
+  {
+    "acronym": "TRV",
+    "full_name": "Tessaly Rash Virus",
+    "category": "infectious disease",
+    "definition": "A virus that causes a ring-shaped rash on the palms and soles of children, mostly in summer camps.",
+    "usage_example": "Three campers developed TRV in the same week."
+  },
+  {
+    "acronym": "HSB",
+    "full_name": "Hand Sanitizer Breakthrough",
+    "category": "infectious disease",
+    "definition": "An infection caught despite frequent use of hand sanitizer, usually from viruses that resist alcohol.",
+    "usage_example": "The outbreak on the ward was an HSB, so soap and water were required."
+  },
+  {
+    "acronym": "CXQ",
+    "full_name": "Castellan Exposure Quotient",
+    "category": "infectious disease",
+    "definition": "A score that estimates the risk of infection after contact with a sick person, based on the duration of contact and the distance.",
+    "usage_example": "A CXQ above 50 means the contact should be tested."
+  },
+  {
+    "acronym": "OFI",
+    "full_name": "Orchard Fruit Infection",
+    "category": "infectious disease",
+    "definition": "A stomach infection from unwashed orchard fruit contaminated by bird droppings. It causes vomiting for about one day.",
+    "usage_example": "The family got OFI after eating cherries straight from the tree."
+  },
+  {
+    "acronym": "VPA",
+    "full_name": "Vashti Parasite Anemia",
+    "category": "infectious disease",
+    "definition": "Anemia caused by a tiny intestinal worm that feeds on blood, found in people who walk barefoot on wet soil.",
+    "usage_example": "The farmer's anemia turned out to be VPA."
+  },
+  {
+    "acronym": "BKX",
+    "full_name": "Brakton Bacterial Exotoxin",
+    "category": "infectious disease",
+    "definition": "A toxin released by Corvidomonas that paralyzes small skin vessels and makes the ulcers spread.",
+    "usage_example": "Antibiotics alone did not stop the ulcer because BKX was already present."
+  },
+  {
+    "acronym": "RVA",
+    "full_name": "Reinfection Vulnerability Age",
+    "category": "infectious disease",
+    "definition": "The number of days after recovery during which a person can catch the same infection again. For Lyrexa Virus it is about 40 days.",
+    "usage_example": "She caught LXV again on day 25, within the RVA."
+  },
+  {
+    "acronym": "DCT",
+    "full_name": "Double Cough Test",
+    "category": "infectious disease",
+    "definition": "A screening test in which the patient coughs twice onto a collection card that changes color in the presence of Lyrexa Virus.",
+    "usage_example": "The school nurse used the DCT on every child with a cough."
+  },
+  {
+    "acronym": "PMZ",
+    "full_name": "pelomazine",
+    "category": "pharmacology",
+    "definition": "An oral medicine that relaxes the esophagus, used for Pellingham Chest Lock and Pellingham Esophageal Cramp.",
+    "usage_example": "Taking PMZ before meals stopped his swallowing pain."
+  },
+  {
+    "acronym": "KTD",
+    "full_name": "kestridol",
+    "category": "pharmacology",
+    "definition": "A pain reliever that acts on the nerves of the spinal cord, used for Marrick Pain Crossover. It causes drowsiness.",
+    "usage_example": "She takes KTD at night because it makes her sleepy."
+  },
+  {
+    "acronym": "VLR",
+    "full_name": "valoranide",
+    "category": "pharmacology",
+    "definition": "A once-daily blood pressure medicine that can cause a dry cough during the first two weeks.",
+    "usage_example": "The cough started a few days after he began VLR."
+  },
+  {
+    "acronym": "HQN",
+    "full_name": "halquinate",
+    "category": "pharmacology",
+    "definition": "A drug that speeds up the release of iron from the liver, used to treat a high Iron Drift Quotient.",
+    "usage_example": "After three months of HQN, his IDQ fell to 2.1."
+  },
+  {
+    "acronym": "ORX",
+    "full_name": "orvaxetine",
+    "category": "pharmacology",
+    "definition": "A medicine for nightmares, taken only on nights after a stressful event.",
+    "usage_example": "He keeps ORX for nights after difficult shifts."
+  },
+  {
+    "acronym": "DPS",
+    "full_name": "Dose Plateau Signal",
+    "category": "pharmacology",
+    "definition": "The point at which increasing a drug's dose no longer improves its effect while side effects keep rising.",
+    "usage_example": "Raising the dose beyond the DPS only made her nauseous."
+  },
+  {
+    "acronym": "TWR",
+    "full_name": "Therapeutic Window Ratio",
+    "category": "pharmacology",
+    "definition": "The ratio between the dose that causes toxicity and the dose that works. A ratio below 3 means the drug needs close monitoring.",
+    "usage_example": "Because of its low TWR, the drug requires monthly blood levels."
+  },
+  {
+    "acronym": "BRX",
+    "full_name": "brenatoxifen",
+    "category": "pharmacology",
+    "definition": "A medicine that lowers brenalin levels in the blood, used to treat Red Cell Banding.",
+    "usage_example": "The banding disappeared from her smear after BRX."
+  },
+  {
+    "acronym": "SLW",
+    "full_name": "Slow-Leak Wafer",
+    "category": "pharmacology",
+    "definition": "A dissolvable wafer placed under the tongue that releases a medicine over eight hours.",
+    "usage_example": "The SLW form let him take the drug once a day."
+  },
+  {
+    "acronym": "CYV",
+    "full_name": "cyvatrel",
+    "category": "pharmacology",
+    "definition": "An antifungal medicine used for Quarry Sand Infection, taken for at least three months.",
+    "usage_example": "He finished four months of CYV and the nodule shrank."
+  },
+  {
+    "acronym": "FMX",
+    "full_name": "fenmorax",
+    "category": "pharmacology",
+    "definition": "A medicine that calms bowel muscle spasms, used for the Ambrecht Gut Wave and the Torvane Bowel Belt.",
+    "usage_example": "FMX reduced her cramps during long fasts."
+  },
+  {
+    "acronym": "NDR",
+    "full_name": "Nocturnal Dose Rule",
+    "category": "pharmacology",
+    "definition": "A dosing rule that moves the evening dose of a drug to bedtime when its effect is needed during sleep, as in Nocturnal Cardiac Racing.",
+    "usage_example": "Following the NDR, his evening pill was moved to 11 p.m."
+  },
+  {
+    "acronym": "ARP",
+    "full_name": "Adverse Reaction Pause",
+    "category": "pharmacology",
+    "definition": "A planned 48-hour break from a medicine after a mild side effect, to check whether the effect goes away.",
+    "usage_example": "After the rash, the doctor ordered an ARP."
+  },
+  {
+    "acronym": "GRT",
+    "full_name": "galvoretin",
+    "category": "pharmacology",
+    "definition": "A medicine that shortens pauses in the heart rhythm, taken before exercise by people with Velmont Rhythm Syndrome.",
+    "usage_example": "She takes GRT an hour before every long run."
+  },
+  {
+    "acronym": "LMB",
+    "full_name": "lumbrafen",
+    "category": "pharmacology",
+    "definition": "A drug that reduces swings in spinal fluid pressure, used for Lumbar Cerebrospinal Flicker.",
+    "usage_example": "LMB eased his headaches caused by LCF."
+  },
+  {
+    "acronym": "CRX",
+    "full_name": "Cortisol Rhythm Index",
+    "category": "laboratory",
+    "definition": "The difference between morning and evening cortisol levels in saliva. A small difference suggests chronic stress.",
+    "usage_example": "Her flat CRX matched months of poor sleep."
+  },
+  {
+    "acronym": "BNQ",
+    "full_name": "Brenalin Quantification",
+    "category": "laboratory",
+    "definition": "The blood test that measures brenalin levels. Normal values are 4 to 12 mg/L.",
+    "usage_example": "The BNQ came back at 25 mg/L."
+  },
+  {
+    "acronym": "UFR",
+    "full_name": "Urine Flicker Ratio",
+    "category": "laboratory",
+    "definition": "The ratio between two proteins in urine that signals early kidney stress, measured on a morning sample.",
+    "usage_example": "An abnormal UFR was the first sign of kidney trouble."
+  },
+  {
+    "acronym": "KMP",
+    "full_name": "Kidney Marker Panel",
+    "category": "laboratory",
+    "definition": "A set of five blood tests that measures kidney filtration and early damage, including the Urine Flicker Ratio.",
+    "usage_example": "The KMP is repeated every six months in diabetic patients."
+  },
+  {
+    "acronym": "GTS",
+    "full_name": "Glucose Trace Slope",
+    "category": "laboratory",
+    "definition": "The rate at which blood sugar falls after a meal, measured with a continuous sensor. A flat slope suggests insulin resistance.",
+    "usage_example": "His GTS stayed flat for three hours after lunch."
+  },
+  {
+    "acronym": "LPV",
+    "full_name": "Lipid Particle Volume",
+    "category": "laboratory",
+    "definition": "The average size of fat particles in the blood. Small particles are linked to a higher risk of heart disease.",
+    "usage_example": "Despite normal cholesterol, her LPV showed many small particles."
+  },
+  {
+    "acronym": "SCT",
+    "full_name": "Saliva Calcium Test",
+    "category": "laboratory",
+    "definition": "A test that measures calcium in saliva, used to predict the risk of tooth decay.",
+    "usage_example": "The dentist ordered an SCT after three new cavities."
+  },
+  {
+    "acronym": "TQR",
+    "full_name": "Thyroid Quiet Ratio",
+    "category": "laboratory",
+    "definition": "The ratio between two thyroid hormones measured after an overnight fast. Low values suggest slow hormone conversion.",
+    "usage_example": "A low TQR explained his fatigue despite a normal TSH."
+  },
+  {
+    "acronym": "WBV",
+    "full_name": "Whole Blood Viscosity",
+    "category": "laboratory",
+    "definition": "A measure of how thick the blood is. High values appear in dehydration and in Sticky Fibrin Aggregation.",
+    "usage_example": "Her WBV dropped back to normal after IV fluids."
+  },
+  {
+    "acronym": "EOC",
+    "full_name": "Electrolyte Overnight Change",
+    "category": "laboratory",
+    "definition": "The change in sodium and potassium between an evening and a morning blood sample, used to detect hormone problems.",
+    "usage_example": "An unusual EOC led to an adrenal workup."
+  },
+  {
+    "acronym": "PNR",
+    "full_name": "Protein Nitrogen Ratio",
+    "category": "laboratory",
+    "definition": "The ratio of protein-derived nitrogen in urine to that in blood, used to check nutrition in hospital patients.",
+    "usage_example": "The PNR showed he was not getting enough protein."
+  },
+  {
+    "acronym": "VDQ",
+    "full_name": "Vitamin D Quotient",
+    "category": "laboratory",
+    "definition": "The ratio of active to stored vitamin D. Values below 0.2 suggest the kidneys are not activating vitamin D.",
+    "usage_example": "Her VDQ was 0.1, pointing to a kidney problem."
+  },
+  {
+    "acronym": "ICR",
+    "full_name": "Inflammation Cascade Reading",
+    "category": "laboratory",
+    "definition": "A blood test that combines three inflammation markers into a single score from 0 to 100.",
+    "usage_example": "An ICR of 80 signaled severe inflammation."
+  },
+  {
+    "acronym": "HBX",
+    "full_name": "Hemoglobin Binding Index",
+    "category": "laboratory",
+    "definition": "How strongly hemoglobin holds on to oxygen, measured in a lab sample. High values are seen in people who live at high altitude.",
+    "usage_example": "The mountain guide's HBX was well above average."
+  },
+  {
+    "acronym": "FST",
+    "full_name": "Fasting Stability Test",
+    "category": "laboratory",
+    "definition": "A test in which blood sugar is measured every two hours during a 24-hour fast to detect episodes of low blood sugar.",
+    "usage_example": "The FST caught a low-sugar episode at hour 18."
+  },
+  {
+    "acronym": "DWS",
+    "full_name": "Dual Wave Sonography",
+    "category": "imaging",
+    "definition": "An ultrasound technique that sends two sound frequencies at once to show surface and deep tissue in a single image.",
+    "usage_example": "DWS showed both the skin lesion and the muscle beneath it."
+  },
+  {
+    "acronym": "RCS",
+    "full_name": "Rotating Contrast Scan",
+    "category": "imaging",
+    "definition": "A CT scan in which contrast dye is injected in three small pulses to show arteries, veins and organs separately.",
+    "usage_example": "The RCS separated the arterial and venous phases clearly."
+  },
+  {
+    "acronym": "HLM",
+    "full_name": "Halo Lung Marker",
+    "category": "imaging",
+    "definition": "A ring of hazy tissue around a nodule on a lung CT, often seen in Quarry Sand Infection.",
+    "usage_example": "An HLM around the nodule raised suspicion of a fungal infection."
+  },
+  {
+    "acronym": "BPV",
+    "full_name": "Bone Polish View",
+    "category": "imaging",
+    "definition": "An X-ray view that highlights the bone surface, used to detect tiny stress fractures in athletes.",
+    "usage_example": "The BPV revealed a hairline fracture in the shin."
+  },
+  {
+    "acronym": "MRF",
+    "full_name": "Magnetic Resonance Fingerprint",
+    "category": "imaging",
+    "definition": "An MRI technique that measures several tissue properties in one scan and produces a color map of the brain.",
+    "usage_example": "MRF mapped the lesion in a single 10-minute scan."
+  },
+  {
+    "acronym": "TNS",
+    "full_name": "Thermal Neck Scan",
+    "category": "imaging",
+    "definition": "An infrared image of the neck that shows heat coming from an overactive thyroid.",
+    "usage_example": "The TNS showed a hot spot on the left thyroid lobe."
+  },
+  {
+    "acronym": "ECX",
+    "full_name": "Echo Contrast Exchange",
+    "category": "imaging",
+    "definition": "A heart ultrasound using tiny gas bubbles to show blood flowing through the heart chambers. It is used to measure Delayed Aortic Expansion.",
+    "usage_example": "ECX confirmed slow expansion of the aortic root."
+  },
+  {
+    "acronym": "CPL",
+    "full_name": "Colon Pathway Lens",
+    "category": "imaging",
+    "definition": "A capsule camera that the patient swallows to photograph the colon, used when a colonoscopy is not possible.",
+    "usage_example": "Because of her heart condition, a CPL was used instead of a colonoscopy."
+  },
+  {
+    "acronym": "SVA",
+    "full_name": "Spine Vertical Alignment",
+    "category": "imaging",
+    "definition": "A measurement on standing X-rays of how far the head sits in front of the pelvis. Values above 5 cm suggest posture problems.",
+    "usage_example": "His SVA of 7 cm explained the back pain."
+  },
+  {
+    "acronym": "GLI",
+    "full_name": "Gadolinium Leak Index",
+    "category": "imaging",
+    "definition": "A measure on MRI of how much contrast leaks out of blood vessels into the brain. It increases with inflammation.",
+    "usage_example": "The GLI was high around the inflamed area."
+  },
+  {
+    "acronym": "PFQ",
+    "full_name": "Perfusion Flash Quantifier",
+    "category": "imaging",
+    "definition": "Software that measures blood flow in the heart muscle from rapid MRI images.",
+    "usage_example": "PFQ showed reduced flow in the lower wall, consistent with AMT."
+  },
+  {
+    "acronym": "ODS",
+    "full_name": "Ostrand Dome Sign",
+    "category": "imaging",
+    "definition": "A dome-shaped lift of the diaphragm on a chest X-ray, caused by gas trapped under it after abdominal surgery.",
+    "usage_example": "The ODS on day two after surgery was expected and harmless."
+  },
+  {
+    "acronym": "KVS",
+    "full_name": "Kidney Velocity Scan",
+    "category": "imaging",
+    "definition": "A Doppler ultrasound that measures blood speed in the kidney arteries to look for narrowing.",
+    "usage_example": "High velocities on the KVS suggested a narrowed renal artery."
+  },
+  {
+    "acronym": "LUG",
+    "full_name": "Lung Ultrasound Grid",
+    "category": "imaging",
+    "definition": "A 12-zone method for scanning the chest with ultrasound and scoring fluid in each zone from 0 to 3.",
+    "usage_example": "His LUG total was 20 out of 36."
+  },
+  {
+    "acronym": "NBX",
+    "full_name": "Nuclear Bone Index",
+    "category": "imaging",
+    "definition": "A bone scan score that counts hot spots where bone turnover is high.",
+    "usage_example": "An NBX of 6 meant six areas of active bone remodeling."
+  },
+  {
+    "acronym": "VNB",
+    "full_name": "Venous Needle Bridge",
+    "category": "procedures",
+    "definition": "A short tube placed between two veins in the arm to make repeated blood draws easier.",
+    "usage_example": "A VNB was placed for her twice-weekly blood tests."
+  },
+  {
+    "acronym": "SCA",
+    "full_name": "Spinal Cold Anesthesia",
+    "category": "procedures",
+    "definition": "Numbing the lower body by cooling the spinal fluid instead of injecting a medicine, used for short leg surgeries.",
+    "usage_example": "The knee arthroscopy was done under SCA."
+  },
+  {
+    "acronym": "PTG",
+    "full_name": "Percutaneous Thermal Glue",
+    "category": "procedures",
+    "definition": "A procedure that seals a leaking vein by heating a special glue injected through the skin.",
+    "usage_example": "PTG closed the varicose vein without surgery."
+  },
+  {
+    "acronym": "EFS",
+    "full_name": "Endoscopic Fold Stitch",
+    "category": "procedures",
+    "definition": "A stitch placed through an endoscope to tighten the opening between the esophagus and the stomach, used for Gastric Reflux Lag.",
+    "usage_example": "After the EFS, his night-time heartburn stopped."
+  },
+  {
+    "acronym": "CWR",
+    "full_name": "Chest Wall Release",
+    "category": "procedures",
+    "definition": "A minor operation that cuts tight bands of tissue over the ribs to make breathing easier.",
+    "usage_example": "CWR improved her breathing after years of scar tightness."
+  },
+  {
+    "acronym": "LBR",
+    "full_name": "Lumbar Balance Rinse",
+    "category": "procedures",
+    "definition": "Removing a small amount of spinal fluid and replacing it with a salt solution to stabilize Lumbar Cerebrospinal Flicker.",
+    "usage_example": "The LBR reduced his pressure swings by half."
+  },
+  {
+    "acronym": "HAB",
+    "full_name": "Heart Anchor Band",
+    "category": "procedures",
+    "definition": "A thin band placed around the base of the heart during surgery to support stretched valves.",
+    "usage_example": "An HAB was added during her bypass surgery."
+  },
+  {
+    "acronym": "TKS",
+    "full_name": "Tessaly Kidney Stent",
+    "category": "procedures",
+    "definition": "A soft tube placed between the kidney and the bladder that dissolves by itself after 30 days.",
+    "usage_example": "With a TKS, no second procedure was needed to remove the stent."
+  },
+  {
+    "acronym": "MIR",
+    "full_name": "Minimal Incision Repair",
+    "category": "procedures",
+    "definition": "Hernia repair performed through a single 2 cm cut, allowing the patient to go home the same day.",
+    "usage_example": "He had an MIR in the morning and was home by dinner."
+  },
+  {
+    "acronym": "DCF",
+    "full_name": "Dry Cast Fixation",
+    "category": "procedures",
+    "definition": "A waterproof cast that hardens in five minutes and allows showering from the day after a fracture.",
+    "usage_example": "The DCF let the child go swimming with a broken wrist."
+  },
+  {
+    "acronym": "ORP",
+    "full_name": "Oderin Rehabilitation Protocol",
+    "category": "procedures",
+    "definition": "A six-week program of balance and hand exercises for Oderin Delayed Neuropathy.",
+    "usage_example": "After the ORP, she could button her shirt again."
+  },
+  {
+    "acronym": "BLX",
+    "full_name": "Bronchial Lavage Extended",
+    "category": "procedures",
+    "definition": "Washing a lung segment with salt water through a bronchoscope for 30 minutes to remove dust, used in Alveolar Lace Fibrosis.",
+    "usage_example": "BLX removed a large amount of cotton dust from the right lower lobe."
+  },
+  {
+    "acronym": "AWT",
+    "full_name": "Awake Tremor Tuning",
+    "category": "procedures",
+    "definition": "Brain surgery done with the patient awake to place a stimulator that reduces hand tremor, guided by the Halvorsen Tremor Index.",
+    "usage_example": "During AWT, the surgeon asked him to draw spirals."
+  },
+  {
+    "acronym": "PQS",
+    "full_name": "Pacemaker Quiet Setting",
+    "category": "procedures",
+    "definition": "A pacemaker mode that only paces when a pause lasts more than three seconds, used in Velmont Rhythm Syndrome.",
+    "usage_example": "Her pacemaker was set to PQS so it rarely needs to fire."
+  },
+  {
+    "acronym": "GFB",
+    "full_name": "Gastric Feeding Bridge",
+    "category": "procedures",
+    "definition": "A tube inserted through the nose into the small intestine to feed patients whose stomach empties too slowly.",
+    "usage_example": "A GFB was placed until his stomach emptying improved."
+  }
+]
