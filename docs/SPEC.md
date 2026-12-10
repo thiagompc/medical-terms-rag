@@ -66,9 +66,11 @@ The ranking lives in Postgres functions (`search_text`, `search_vector`, `search
 - Tools:
   - `search_terms(query: string, limit?: number)`: hybrid search; returns acronym, full name and a definition snippet.
   - `get_term_details(acronym: string)`: returns the full term, or an error if the acronym does not exist.
+- Chat model: `gemini-3.5-flash`, temperature 0. Tool argument schemas are generated from the same zod schemas that validate the calls; an invalid call or unknown tool goes back to the model as an `error` response instead of failing the run.
 - Limit of **5 steps** (model calls). If it is exceeded, the answer is "I don't know".
 - The answer cites the acronyms it used as `[ACRONYM]`, and every citation must come from a tool result in the same conversation.
 - If no tool returns enough grounding, the answer is "I don't know: the dictionary has no information about this."
+- Grounding is enforced in code, not only asked for in the prompt: a final answer with no citations, or citing a term no tool returned, is replaced by "I don't know". Each run reports an outcome (`answer`, `abstained`, `ungrounded`, `step_limit`) and keeps the model's original draft for the evals.
 
 ## Evaluation
 
@@ -95,5 +97,5 @@ Evals call the API, so they run as a separate command (`npm run eval`) and are n
 DATABASE_URL=postgres://rag:rag@localhost:5432/medical_terms
 GEMINI_API_KEY=
 GEMINI_EMBEDDING_MODEL=gemini-embedding-001
-GEMINI_CHAT_MODEL=gemini-2.5-flash
+GEMINI_CHAT_MODEL=gemini-3.5-flash
 ```

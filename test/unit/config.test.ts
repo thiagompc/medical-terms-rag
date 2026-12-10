@@ -21,7 +21,7 @@ describe('loadGeminiConfig', () => {
   it('fills in default model names', () => {
     const config = loadGeminiConfig({ GEMINI_API_KEY: 'test-key' });
     expect(config.GEMINI_EMBEDDING_MODEL).toBe('gemini-embedding-001');
-    expect(config.GEMINI_CHAT_MODEL).toBe('gemini-2.5-flash');
+    expect(config.GEMINI_CHAT_MODEL).toBe('gemini-3.5-flash');
   });
 
   it('treats an empty key as missing', () => {

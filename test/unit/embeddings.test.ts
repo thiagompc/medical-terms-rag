@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { normalize, retryDelayMs, toVectorLiteral } from '../../src/embeddings.ts';
+import { normalize, toVectorLiteral } from '../../src/embeddings.ts';
+import { retryDelayMs } from '../../src/retry.ts';
 import { contentHash, documentText } from '../../src/ingest.ts';
 import type { Term } from '../../src/terms.ts';
 
